@@ -1,0 +1,177 @@
+<!doctype html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <title>Task Manager Dashboard Preview</title>
+
+    <link rel="stylesheet"
+          href="../frontend/src/styles.css">
+
+    <style>
+        body {
+            background: #f5f7fb;
+        }
+
+        .dashboard {
+            min-height: 100vh;
+        }
+
+        .preview-note {
+            text-align: center;
+            color: #667085;
+            font-size: 13px;
+            margin-top: 15px;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="dashboard">
+
+    <!-- Dashboard Header -->
+
+    <div class="dashboard-header">
+
+        <h1>
+            Welcome, Reshma
+        </h1>
+
+        <button>
+            Logout
+        </button>
+
+    </div>
+
+
+    <!-- Create Task Form -->
+
+    <div class="task-form">
+
+        <h2>
+            Create Task
+        </h2>
+
+        <label>
+            Title
+            <input
+                type="text"
+                value="Complete REST API Assignment"
+            >
+        </label>
+
+        <label>
+            Description
+            <textarea rows="4">Complete the task manager implementation and prepare the project report.</textarea>
+        </label>
+
+        <button>
+            Add Task
+        </button>
+
+    </div>
+
+
+    <!-- Tasks -->
+
+    <h2>
+        Tasks
+    </h2>
+
+
+    <div class="task-grid">
+
+        <!-- Task 1 -->
+
+        <article class="task-card">
+
+            <h3>
+                Complete REST API Assignment
+            </h3>
+
+            <p>
+                Finish the REST API implementation
+                and test all required endpoints.
+            </p>
+
+            <div class="task-actions">
+
+                <button>
+                    Edit
+                </button>
+
+                <button>
+                    Delete
+                </button>
+
+            </div>
+
+        </article>
+
+
+        <!-- Task 2 -->
+
+        <article class="task-card">
+
+            <h3>
+                Prepare Project Report
+            </h3>
+
+            <p>
+                Add screenshots, API testing results,
+                and project documentation.
+            </p>
+
+            <div class="task-actions">
+
+                <button>
+                    Edit
+                </button>
+
+                <button>
+                    Delete
+                </button>
+
+            </div>
+
+        </article>
+
+
+        <!-- Task 3 -->
+
+        <article class="task-card">
+
+            <h3>
+                Test API Endpoints
+            </h3>
+
+            <p>
+                Verify GET, POST, PUT and DELETE
+                operations using the API.
+            </p>
+
+            <div class="task-actions">
+
+                <button>
+                    Edit
+                </button>
+
+                <button>
+                    Delete
+                </button>
+
+            </div>
+
+        </article>
+
+
+    </div>
+
+    <p class="preview-note">
+        Task Manager Dashboard – Report Preview
+    </p>
+
+</div>
+
+</body>
+</html>
